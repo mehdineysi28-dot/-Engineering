@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#090e1b" />
+  <meta name="description" content="دستیار مهندسی نیل؛ همراه فارسی برای آموزش و کارهای مهندسی عمران" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <title>نیل | دستیار مهندسی</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="نیل"><span class="brand-mark">N</span><span><b>NEEL</b><small>دستیار مهندسی</small></span></a>
+      <div class="top-status"><i></i><span>نسخه مستقل آزمایشی</span></div>
+      <button id="installBtn" class="install-btn" hidden>نصب برنامه</button>
+    </header>
+    <main class="layout">
+      <section class="hero">
+        <div class="hero-copy"><span class="eyebrow">همراه هوشمند تو</span><h1>سلام، من <em>نیل</em> هستم.</h1><p>برای یادگیری، ایده‌پردازی و حل مسئله‌های مهندسی عمران کنارتم.</p></div>
+        <div class="avatar-stage">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div id="avatar3d" role="img" aria-label="شخصیت سه‌بعدی متحرک نیل"></div>
+          <div class="avatar-caption"><span class="pulse"></span><span id="avatarState">آماده گفتگو</span></div>
+        </div>
+        <div class="quick-actions">
+          <button data-prompt="از پایه مهندسی عمران را به من آموزش بده." class="quick-card"><span>⌂</span><b>آموزش عمران</b><small>از پایه تا اجرا</small></button>
+          <button data-prompt="می‌خواهم زبان انگلیسی را از سطح فعلی‌ام شروع کنم." class="quick-card"><span>文</span><b>زبان انگلیسی</b><small>تمرین روزانه</small></button>
+          <button data-prompt="برای خواندن نقشه‌های سازه از کجا شروع کنم؟" class="quick-card"><span>▤</span><b>نقشه‌خوانی</b><small>تحلیل مرحله‌ای</small></button>
+        </div>
+      </section>
+      <section class="workspace">
+        <div class="section-head"><div><span class="eyebrow">گفتگوی زنده</span><h2>با نیل صحبت کن</h2></div><span class="local-pill">● رابط محلی</span></div>
+        <div id="messages" class="messages" aria-live="polite">
+          <article class="message neel"><div class="message-avatar">N</div><div><b>نیل</b><p>سلام! خوش اومدی. می‌تونیم درباره عمران، درس‌ها یا هر موضوعی گفتگو کنیم. برای شروع، پیامت رو بنویس یا روی میکروفون بزن.</p></div></article>
+        </div>
+        <div id="photoPreview" class="photo-preview" hidden></div>
+        <form id="chatForm" class="composer">
+          <label class="attach" title="انتخاب عکس">＋<input id="photoInput" type="file" accept="image/*" hidden /></label>
+          <textarea id="prompt" rows="1" placeholder="پیامت رو برای نیل بنویس..." aria-label="پیام"></textarea>
+          <button type="button" id="micBtn" class="mic" aria-label="شروع گفتار">🎙</button>
+          <button type="submit" class="send" aria-label="ارسال پیام">➤</button>
+        </form>
+        <div class="footnote">نسخه اولیه مستقل • گفتگو و گفتار آزمایشی • برای پاسخ هوشمند کامل هنوز مدل AI متصل نشده است.</div>
+      </section>
+    </main>
+    <footer><span>NEEL ENGINEERING</span><span>ساخته‌شده برای موبایل · قابل نصب</span></footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
