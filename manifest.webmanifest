@@ -1,0 +1,11 @@
+{
+  "name": "نیل | دستیار مهندسی",
+  "short_name": "نیل",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080d19",
+  "theme_color": "#090e1b",
+  "icons": []
+}
